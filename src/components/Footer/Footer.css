@@ -1,0 +1,36 @@
+
+.main-footer {
+    background: #fdf5f7;
+    text-align: center;
+    padding: 45px 20px 25px;
+}
+
+.footer-logo {
+    font-family: 'Allura', cursive;
+    font-size: 34px;
+    color: #c47d96;
+    text-decoration: none;
+}
+
+.footer-logo span {
+    color: #a85d78;
+}
+
+.main-footer p {
+    color: #82747b;
+    font-size: 13px;
+    margin: 8px 0 25px;
+}
+
+.footer-line {
+    width: 85%;
+    max-width: 1100px;
+    height: 1px;
+    background: #efdce3;
+    margin: 0 auto 20px;
+}
+
+.main-footer small {
+    color: #a69aa0;
+    font-size: 11px;
+}

@@ -1,0 +1,530 @@
+
+/* =================================
+   HOME PAGE - GENERAL
+================================= */
+
+.home-page {
+  width: 100%;
+  overflow: hidden;
+  background: #ffffff;
+  color: #34252d;
+  font-family: 'Poppins', sans-serif;
+}
+
+.home-container {
+  width: min(1160px, 88%);
+  margin: 0 auto;
+}
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.home-hero {
+  position: relative;
+  min-height: 690px;
+  display: flex;
+  align-items: center;
+  padding: 85px 0 105px;
+  background:
+    radial-gradient(circle at 82% 30%, #f9e9ef 0, transparent 29%),
+    linear-gradient(115deg, #ffffff 45%, #fdf5f7 100%);
+}
+
+.home-container {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 75px;
+}
+
+/* =================================
+   HERO CONTENT
+================================= */
+
+.hero-content {
+  max-width: 590px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-eyebrow,
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #a85d78;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+}
+
+.eyebrow-line {
+  width: 30px;
+  height: 1px;
+  background: #c47d96;
+}
+
+.hero-title {
+  margin: 25px 0 15px;
+  font-size: clamp(42px, 5vw, 65px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -2px;
+  color: #34252d;
+}
+
+.hero-title span {
+  display: block;
+  color: #bd718c;
+  font-weight: 600;
+}
+
+.hero-subtitle {
+  margin: 22px 0 16px;
+  color: #4c3b44;
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.hero-description {
+  max-width: 490px;
+  margin: 0;
+  color: #82747b;
+  font-size: 14px;
+  line-height: 2;
+  font-weight: 400;
+}
+
+/* =================================
+   HERO BUTTONS
+================================= */
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 32px;
+}
+
+.hero-btn {
+  min-height: 50px;
+  padding: 0 23px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.primary-btn-home {
+  background: #bd718c;
+  color: #ffffff;
+  border: 1px solid #bd718c;
+}
+
+.primary-btn-home:hover {
+  background: #a85d78;
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 9px 20px rgba(168, 93, 120, 0.2);
+}
+
+.primary-btn-home span {
+  font-size: 17px;
+}
+
+.outline-btn-home {
+  color: #59434e;
+  border: 1px solid #e8cbd6;
+  background: transparent;
+}
+
+.outline-btn-home:hover {
+  background: #f8e9ed;
+  color: #a85d78;
+  transform: translateY(-3px);
+}
+
+/* =================================
+   SOCIAL LINKS
+================================= */
+
+.hero-social {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-top: 55px;
+}
+
+.hero-social span {
+  color: #a99aa1;
+  font-size: 9px;
+  letter-spacing: 1.8px;
+  font-weight: 600;
+}
+
+.hero-social a {
+  color: #67545e;
+  font-size: 11px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.hero-social a:hover {
+  color: #bd718c;
+}
+
+/* =================================
+   PORTRAIT IMAGE DESIGN
+================================= */
+
+.hero-visual {
+  position: relative;
+  width: 100%;
+  max-width: 430px;
+  height: 490px;
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portrait-backdrop {
+  position: absolute;
+  width: 330px;
+  height: 410px;
+  top: 35px;
+  right: 5px;
+  background: #f5dfe7;
+  border-radius: 8px;
+  transform: rotate(7deg);
+}
+
+.portrait-frame {
+  position: relative;
+  z-index: 1;
+  width: 335px;
+  height: 420px;
+  overflow: hidden;
+  border: 8px solid #ffffff;
+  border-radius: 5px;
+  background: #f8e9ed;
+  box-shadow: 0 18px 45px rgba(168, 93, 120, 0.13);
+}
+
+.hero-profile-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.portrait-label {
+  position: absolute;
+  z-index: 2;
+  bottom: 18px;
+  left: 5px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #a85d78;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.portrait-label-line {
+  width: 35px;
+  height: 1px;
+  background: #bd718c;
+}
+
+.portrait-decoration {
+  position: absolute;
+  top: 20px;
+  left: 5px;
+  color: #bd718c;
+  font-size: 34px;
+}
+
+/* =================================
+   SCROLL INDICATOR
+================================= */
+
+.hero-bottom {
+  position: absolute;
+  bottom: 25px;
+  left: 6%;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: #a99aa1;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.scroll-line {
+  width: 45px;
+  height: 1px;
+  background: #d7a7b8;
+}
+
+/* =================================
+   INTRO SECTION
+================================= */
+
+.home-intro {
+  padding: 90px 0;
+  background: #ffffff;
+}
+
+.intro-container {
+  width: min(1050px, 84%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  column-gap: 90px;
+  row-gap: 25px;
+}
+
+.intro-heading h2 {
+  max-width: 420px;
+  margin: 18px 0 0;
+  color: #34252d;
+  font-size: 34px;
+  line-height: 1.4;
+  font-weight: 500;
+}
+
+.intro-heading h2 span {
+  color: #bd718c;
+}
+
+.intro-description {
+  margin: 0;
+  color: #82747b;
+  font-size: 13px;
+  line-height: 2.1;
+}
+
+.intro-link {
+  grid-column: 2;
+  justify-self: start;
+  color: #a85d78;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid #d9a8ba;
+  padding-bottom: 6px;
+  transition: all 0.3s ease;
+}
+
+.intro-link span {
+  margin-left: 8px;
+}
+
+.intro-link:hover {
+  color: #7e4058;
+  border-color: #7e4058;
+}
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 992px) {
+
+  .home-container {
+    gap: 35px;
+    grid-template-columns: 1fr 0.85fr;
+  }
+
+  .hero-title {
+    font-size: 48px;
+  }
+
+  .hero-visual {
+    height: 430px;
+  }
+
+  .portrait-frame {
+    width: 280px;
+    height: 365px;
+  }
+
+  .portrait-backdrop {
+    width: 275px;
+    height: 350px;
+  }
+
+  .intro-container {
+    column-gap: 45px;
+  }
+}
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+
+  .home-hero {
+    padding: 65px 0 85px;
+  }
+
+  .home-container {
+    width: 88%;
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .hero-content {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .hero-eyebrow {
+    justify-content: center;
+  }
+
+  .hero-title {
+    font-size: 48px;
+    letter-spacing: -1.5px;
+  }
+
+  .hero-subtitle {
+    font-size: 17px;
+  }
+
+  .hero-description {
+    margin: 0 auto;
+  }
+
+  .hero-buttons,
+  .hero-social {
+    justify-content: center;
+  }
+
+  .hero-social {
+    margin-top: 35px;
+  }
+
+  .hero-visual {
+    justify-self: center;
+    max-width: 390px;
+    height: 430px;
+  }
+
+  .portrait-frame {
+    width: 290px;
+    height: 370px;
+  }
+
+  .portrait-backdrop {
+    width: 285px;
+    height: 360px;
+    right: 20px;
+  }
+
+  .portrait-label {
+    left: 10px;
+  }
+
+  .hero-bottom {
+    left: 6%;
+  }
+
+  .intro-container {
+    width: 88%;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    text-align: center;
+  }
+
+  .intro-heading h2 {
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 30px;
+  }
+
+  .intro-link {
+    grid-column: 1;
+    justify-self: center;
+  }
+}
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 480px) {
+
+  .hero-title {
+    font-size: 39px;
+  }
+
+  .hero-subtitle {
+    font-size: 15px;
+  }
+
+  .hero-description {
+    font-size: 12px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-btn {
+    width: 100%;
+  }
+
+  .hero-social {
+    gap: 13px;
+    flex-wrap: wrap;
+  }
+
+  .hero-visual {
+    height: 380px;
+  }
+
+  .portrait-frame {
+    width: 245px;
+    height: 325px;
+  }
+
+  .portrait-backdrop {
+    width: 240px;
+    height: 315px;
+  }
+
+  .portrait-label {
+    bottom: 10px;
+    font-size: 9px;
+  }
+
+  .portrait-decoration {
+    font-size: 27px;
+  }
+
+  .home-intro {
+    padding: 65px 0;
+  }
+
+  .intro-heading h2 {
+    font-size: 26px;
+  }
+
+  .hero-bottom {
+    font-size: 8px;
+  }
+}

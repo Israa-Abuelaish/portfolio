@@ -1,0 +1,501 @@
+
+/* =================================
+   PROJECTS PAGE
+================================= */
+
+.projects-page {
+  width: 100%;
+  overflow: hidden;
+  background: #ffffff;
+  color: #34252d;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* =================================
+   PAGE HEADER
+================================= */
+
+.projects-header {
+  padding: 85px 20px 75px;
+  text-align: center;
+  background: linear-gradient(135deg, #fdf5f7, #ffffff);
+}
+
+.projects-eyebrow,
+.projects-small-title {
+  color: #a85d78;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+}
+
+.projects-header h1 {
+  margin: 18px 0 12px;
+  color: #34252d;
+  font-size: 52px;
+  font-weight: 600;
+}
+
+.projects-header h1 span {
+  color: #bd718c;
+}
+
+.projects-header p {
+  max-width: 580px;
+  margin: 0 auto;
+  color: #82747b;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* =================================
+   PROJECTS INTRO
+================================= */
+
+.projects-intro {
+  padding: 85px 0;
+  background: #ffffff;
+}
+
+.projects-intro-container {
+  width: min(1100px, 88%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 80px;
+}
+
+.projects-intro-content {
+  max-width: 650px;
+}
+
+.projects-intro-content h2 {
+  margin: 18px 0 22px;
+  color: #34252d;
+  font-size: 34px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.projects-intro-content h2 span {
+  color: #bd718c;
+}
+
+.projects-intro-content p {
+  margin: 0;
+  color: #82747b;
+  font-size: 13px;
+  line-height: 2.1;
+}
+
+/* Decoration */
+
+.projects-intro-decoration {
+  min-height: 230px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  background: linear-gradient(135deg, #f8e9ed, #fdf5f7);
+  border: 1px solid #f0dce4;
+  border-radius: 8px;
+}
+
+.projects-code-symbol {
+  color: #bd718c;
+  font-size: 65px;
+  font-weight: 500;
+  letter-spacing: 5px;
+}
+
+.projects-decoration-text {
+  color: #a85d78;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+/* =================================
+   PROJECTS GALLERY
+================================= */
+
+.projects-gallery {
+  padding: 90px 0;
+  background: #fdf5f7;
+}
+
+.projects-container {
+  width: min(1150px, 90%);
+  margin: 0 auto;
+}
+
+.projects-section-heading {
+  max-width: 600px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.projects-section-heading h2 {
+  margin: 15px 0 10px;
+  color: #34252d;
+  font-size: 36px;
+  font-weight: 500;
+}
+
+.projects-section-heading h2 span {
+  color: #bd718c;
+}
+
+.projects-section-heading p {
+  margin: 0;
+  color: #82747b;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* =================================
+   PROJECT CARDS
+================================= */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.project-card {
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #f0dce4;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px rgba(168, 93, 120, 0.10);
+}
+
+/* Project Image */
+
+.project-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 235px;
+  overflow: hidden;
+  background: #f8e9ed;
+}
+
+.project-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-image {
+  transform: scale(1.05);
+}
+
+.project-category {
+  position: absolute;
+  left: 18px;
+  bottom: 18px;
+  padding: 8px 13px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #a85d78;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* Project Content */
+
+.project-content {
+  padding: 25px;
+}
+
+.project-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 12px;
+}
+
+.project-title-row h3 {
+  margin: 0;
+  color: #44323b;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.project-id {
+  color: #e8cbd6;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.project-description {
+  min-height: 55px;
+  margin: 0 0 20px;
+  color: #82747b;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* Technologies */
+
+.project-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.project-tech {
+  padding: 7px 11px;
+  background: #fdf5f7;
+  border: 1px solid #f0dce4;
+  border-radius: 4px;
+  color: #a85d78;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+/* Project Links */
+
+.project-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-top: 17px;
+  border-top: 1px solid #f3e7ec;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.github-link {
+  color: #44323b;
+}
+
+.github-link:hover {
+  color: #bd718c;
+}
+
+.demo-link {
+  color: #bd718c;
+}
+
+.demo-link:hover {
+  color: #a85d78;
+}
+
+.disabled-link {
+  color: #c6b8be;
+  cursor: default;
+}
+
+/* =================================
+   CLOSING SECTION
+================================= */
+
+.projects-closing {
+  padding: 90px 20px;
+  background: #ffffff;
+  text-align: center;
+}
+
+.projects-closing-container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.projects-closing h2 {
+  margin: 18px 0;
+  color: #34252d;
+  font-size: 34px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.projects-closing h2 span {
+  color: #bd718c;
+}
+
+.projects-closing p {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #82747b;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.projects-contact-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 28px;
+  padding: 15px 25px;
+  background: #bd718c;
+  color: #ffffff;
+  border: 1px solid #bd718c;
+  border-radius: 5px;
+  font-size: 12px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.projects-contact-btn:hover {
+  background: #a85d78;
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(168, 93, 120, 0.18);
+}
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 992px) {
+
+  .projects-intro-container {
+    gap: 40px;
+  }
+
+  .projects-intro-content h2 {
+    font-size: 29px;
+  }
+
+  .projects-grid {
+    gap: 20px;
+  }
+
+  .project-image-wrapper {
+    height: 200px;
+  }
+
+  .project-content {
+    padding: 22px;
+  }
+}
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+
+  .projects-header {
+    padding: 65px 15px;
+  }
+
+  .projects-header h1 {
+    font-size: 42px;
+  }
+
+  .projects-intro {
+    padding: 65px 0;
+  }
+
+  .projects-intro-container {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .projects-intro-content {
+    text-align: center;
+  }
+
+  .projects-intro-content h2 {
+    font-size: 28px;
+  }
+
+  .projects-intro-decoration {
+    min-height: 190px;
+  }
+
+  .projects-gallery {
+    padding: 70px 0;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .project-image-wrapper {
+    height: 230px;
+  }
+
+  .projects-closing {
+    padding: 70px 20px;
+  }
+
+  .projects-closing h2 {
+    font-size: 27px;
+  }
+}
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 480px) {
+
+  .projects-header h1 {
+    font-size: 36px;
+  }
+
+  .projects-header p {
+    font-size: 12px;
+  }
+
+  .projects-intro-content h2 {
+    font-size: 25px;
+  }
+
+  .projects-intro-content p {
+    font-size: 12px;
+  }
+
+  .projects-section-heading h2 {
+    font-size: 29px;
+  }
+
+  .project-image-wrapper {
+    height: 190px;
+  }
+
+  .project-content {
+    padding: 20px;
+  }
+
+  .project-title-row h3 {
+    font-size: 17px;
+  }
+
+  .project-description {
+    font-size: 11px;
+  }
+
+  .projects-closing h2 {
+    font-size: 24px;
+  }
+
+  .projects-closing p {
+    font-size: 12px;
+  }
+}

@@ -1,38 +1,102 @@
+
 .App {
-  text-align: center;
+    width: 100%;
+    min-height: 100vh;
+    background: var(--white);
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+section {
+    position: relative;
+    width: 100%;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.section-padding {
+    padding: 100px 0;
 }
 
-.App-link {
-  color: #61dafb;
+.section-title {
+    text-align: center;
+    margin-bottom: 55px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.section-title span {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.section-title h2 {
+    color: var(--text-dark);
+    font-size: 38px;
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+.section-title h2 span {
+    color: var(--primary);
+    font-size: inherit;
+    letter-spacing: normal;
+}
+
+.section-title p {
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-top: 15px;
+    line-height: 1.8;
+}
+
+.primary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 27px;
+    background: var(--primary);
+    color: var(--white);
+    border-radius: 30px;
+    border: 1px solid var(--primary);
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.primary-btn:hover {
+    background: var(--primary-dark);
+    border-color: var(--primary-dark);
+    color: var(--white);
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 27px;
+    border: 1px solid var(--border);
+    color: var(--primary-dark);
+    border-radius: 30px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.secondary-btn:hover {
+    background: var(--pink-light);
+    color: var(--primary-dark);
+}
+
+@media (max-width: 768px) {
+    .section-padding {
+        padding: 70px 0;
+    }
+
+    .section-title h2 {
+        font-size: 30px;
+    }
 }
