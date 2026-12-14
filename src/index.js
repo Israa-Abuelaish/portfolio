@@ -16,7 +16,7 @@ const basename = process.env.PUBLIC_URL
 
 root.render(
   <React.StrictMode>
-    <BrowserRouter basename={basename}>
+    <BrowserRouter>
       <App />
     </BrowserRouter>
   </React.StrictMode>
