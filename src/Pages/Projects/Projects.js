@@ -13,7 +13,9 @@ export default function Projects() {
             description:
                 'A platform that connects local stores with customers through limited-time offers and discounts. It helps users discover nearby deals, follow their favorite stores, and stay updated with the latest promotions.',
             technologies: ['Node.js', 'Express.js', 'PostgreSQL', 'JWT', 'bcrypt'],
-            image: '/images/lahe7 hala7.jpeg',
+            image: `${process.env.PUBLIC_URL}/images/lahe7 hala7.jpeg`,
+            imagePosition: 'center',
+            imageFit: 'cover',
             github: '',
             demo: ''
         },
@@ -24,7 +26,9 @@ export default function Projects() {
             description:
                 'A clean and graceful Admin Dashboard for User & Product Management built with HTML, CSS, and Vanilla JS.',
             technologies: ['HTML', 'CSS', 'JavaScript'],
-            image: '/images/modern-admin-dashboard.webp',
+            image: `${process.env.PUBLIC_URL}/images/modern-admin-dashboard.webp`,
+            imagePosition: 'center',
+            imageFit: 'cover',
             github: 'https://github.com/Israa-Abuelaish/Modern-Admin-Dashboard',
             demo: 'https://israa-abuelaish.github.io/Modern-Admin-Dashboard/'
         },
@@ -35,7 +39,9 @@ export default function Projects() {
             description:
                 'A responsive beauty salon web project showcasing skin and hair care, occasion makeup services (weddings, parties, fashion, and photo shoots), appointment booking, and offer subscriptions.',
             technologies: ['HTML', 'CSS'],
-            image: '/images/beauty salon.webp',
+            image: `${process.env.PUBLIC_URL}/images/beauty salon.webp`,
+            imagePosition: 'center',
+            imageFit: 'cover',
             github: 'https://github.com/Israa-Abuelaish/Beauty-Salon',
             demo: 'https://israa-abuelaish.github.io/Beauty-Salon/'
         },
@@ -47,7 +53,9 @@ export default function Projects() {
             description:
                 'Sweet Hub is a UI/UX design project for an online dessert ordering store. It provides a simple and engaging shopping experience, allowing users to explore desserts, browse product details, and place orders through an intuitive interface. Designed using Figma, with a focus on visual consistency, usability, and user experience.',
             technologies: ['Figma'],
-            image: '/images/sweet-hub.png',
+            image: `${process.env.PUBLIC_URL}/images/sweet-hub.png`,
+            imagePosition: 'center',
+            imageFit: 'contain',
             github: '',
             demo: ''
         }
@@ -95,12 +103,13 @@ export default function Projects() {
                     </div>
 
                     <div className="projects-intro-decoration">
-                        <span className="projects-code-symbol">
-                            {'</>'}
-                        </span>
-
-                        <span className="projects-decoration-text">
-                            DESIGN. DEVELOP. CREATE.
+                        <img
+                            src={`${process.env.PUBLIC_URL}/images/programming-workspace.jpg`}
+                            alt="Programming and web development dashboard"
+                            className="projects-decoration-image"
+                        />
+                        <span className="projects-decoration-overlay">
+                            {'</>'} &nbsp; DEVELOP. CREATE.
                         </span>
                     </div>
 
@@ -137,6 +146,11 @@ export default function Projects() {
                                         src={project.image}
                                         alt={project.title}
                                         className="project-image"
+                                        loading="lazy"
+                                        style={{
+                                            objectFit: project.imageFit,
+                                            objectPosition: project.imagePosition
+                                        }}
                                     />
 
                                     <span className="project-category">

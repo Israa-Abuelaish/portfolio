@@ -22,7 +22,7 @@ export default function About() {
 
                         <div className="about-image">
                             <img
-                                src="/images/profile.jpeg"
+                                src={`${process.env.PUBLIC_URL}/images/profile.jpeg`}
                                 alt="ISRAA ABUELAISH
 "
                             />

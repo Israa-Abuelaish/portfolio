@@ -92,6 +92,7 @@
 /* Decoration */
 
 .projects-intro-decoration {
+  position: relative;
   min-height: 230px;
   display: flex;
   flex-direction: column;
@@ -101,20 +102,35 @@
   background: linear-gradient(135deg, #f8e9ed, #fdf5f7);
   border: 1px solid #f0dce4;
   border-radius: 8px;
+  overflow: hidden;
 }
 
-.projects-code-symbol {
-  color: #bd718c;
-  font-size: 65px;
-  font-weight: 500;
-  letter-spacing: 5px;
+.projects-decoration-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.5s ease;
 }
 
-.projects-decoration-text {
+.projects-intro-decoration:hover .projects-decoration-image {
+  transform: scale(1.05);
+}
+
+.projects-decoration-overlay {
+  position: relative;
+  z-index: 1;
+  max-width: calc(100% - 40px);
+  padding: 11px 14px;
+  background: rgba(255, 255, 255, 0.92);
   color: #a85d78;
+  border-radius: 4px;
   font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 3px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-align: center;
 }
 
 /* =================================
@@ -166,6 +182,8 @@
 }
 
 .project-card {
+  display: flex;
+  flex-direction: column;
   overflow: hidden;
   background: #ffffff;
   border: 1px solid #f0dce4;
@@ -175,7 +193,8 @@
 
 .project-card:hover {
   transform: translateY(-7px);
-  box-shadow: 0 15px 35px rgba(168, 93, 120, 0.10);
+  border-color: #e5bfcd;
+  box-shadow: 0 15px 35px rgba(168, 93, 120, 0.14);
 }
 
 /* Project Image */
@@ -183,7 +202,7 @@
 .project-image-wrapper {
   position: relative;
   width: 100%;
-  height: 235px;
+  aspect-ratio: 16 / 10;
   overflow: hidden;
   background: #f8e9ed;
 }
@@ -192,7 +211,6 @@
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
   transition: transform 0.5s ease;
 }
 
@@ -202,6 +220,7 @@
 
 .project-category {
   position: absolute;
+  z-index: 2;
   left: 18px;
   bottom: 18px;
   padding: 8px 13px;
@@ -215,6 +234,7 @@
 /* Project Content */
 
 .project-content {
+  flex: 1;
   padding: 25px;
 }
 
@@ -383,10 +403,6 @@
     gap: 20px;
   }
 
-  .project-image-wrapper {
-    height: 200px;
-  }
-
   .project-content {
     padding: 22px;
   }
@@ -436,10 +452,6 @@
     gap: 22px;
   }
 
-  .project-image-wrapper {
-    height: 230px;
-  }
-
   .projects-closing {
     padding: 70px 20px;
   }
@@ -473,10 +485,6 @@
 
   .projects-section-heading h2 {
     font-size: 29px;
-  }
-
-  .project-image-wrapper {
-    height: 190px;
   }
 
   .project-content {

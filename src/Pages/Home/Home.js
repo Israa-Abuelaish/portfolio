@@ -64,7 +64,7 @@ export default function Home() {
 
                         <div className="portrait-frame">
                             <img
-                                src="/images/profile.jpeg"
+                                src={`${process.env.PUBLIC_URL}/images/profile.jpeg`}
                                 alt="Portrait of Israa Abuelaish"
                                 className="hero-profile-image"
                             />
